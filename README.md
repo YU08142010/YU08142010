@@ -19,8 +19,6 @@
 ### 技術(学習途中)
 - 🐍**Python** : 初めてのプログラミング言語
 
-- 🐧**Linuxコマンド** : まだまだ途中ですが頑張って勉強しています！
-
 - ⚙️**C言語** : コンピューターの仕組みを理解したい
 
 ```c
@@ -31,7 +29,7 @@ int main(void) {
 }
 ```
 
-- 🐧**Linux** : 最近Proxmoxサーバーを立てました！
+- 🐧**Linux** : コマンドはまだまだ勉強中ですが、最近Proxmoxサーバーを立てました！
 
 ### 話しかけてほしいこと
 できれば私の知ってる言語のことについてなら最高ですが、いろんなことを学びたいのでほんとになんでもOKです！でも**私のレベル**でもわかるようなことにしてください！
@@ -42,24 +40,22 @@ int main(void) {
 <summary><b>English</b></summary>
 
 ### About Me
-Hi, I'm a beginner programmer. I am currently learning **Python,C,Shell**. I can only do the basics, but lately, I've been learning about how computers work using C. Please be kind!
+Hi, I'm a beginner programmer. I am currently learning **Python, C, Shell**. I can only do the basics, but lately, I've been learning about how computers work using C. Please be kind!
 
-### Tech(Learning)
+### Tech (Learning)
 - 🐍**Python** : My first programming language
-
-- 🐧**Linux Commands** : Still a work in progress, but I'm studying hard!
 
 - ⚙️**C** : I want to understand how computers work
 
 ```c
 #include <stdio.h>
 int main(void) {
-    printf("Nice to meet you！\n");
+    printf("Nice to meet you!\n");
     return 0;
 }
 ```
 
-- 🐧**Linux** : I recently set up a Proxmox server!
+- 🐧**Linux** : I'm still studying the commands, but I recently set up a Proxmox server!
 
 ### Feel free to talk to me about...
 If possible, I'd love to chat about the languages I know, but I'm really open to anything because I want to learn a lot of things! But please make it something that even **my level** can understand!
